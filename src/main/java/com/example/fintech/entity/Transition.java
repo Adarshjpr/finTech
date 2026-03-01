@@ -33,7 +33,7 @@ private Double amount;
 
 @ManyToOne
 @JoinColumn(name = "wallet_id")
-   @JsonBackReference
-private Wallet walletid ;
+@JsonBackReference
+private Wallet wallet;
 
 }

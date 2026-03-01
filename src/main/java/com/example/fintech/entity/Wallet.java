@@ -41,9 +41,8 @@ public class Wallet {
     private  User  user;  //
 
 
-@OneToMany(cascade = CascadeType.ALL  , mappedBy = "walletid")
+@OneToMany(mappedBy = "wallet", cascade = CascadeType.ALL)
 @JsonManagedReference
-private List<Transition> transition;
-
+private List<Transition> transitions;
 
 }
